@@ -1,0 +1,13 @@
+﻿{% extends 'static_pages_templates/base.html' %}
+{% block theme %}luxury{% endblock %}
+{% block title %}Contact Us{% endblock %}
+{% block h1 %}Get In Touch{% endblock %}
+{% block h2 %}We'd love to hear from you{% endblock %}
+{% block main %}
+    <div class='form-control w-full max-w-xs gap-4'>
+        <input type='text' placeholder='Your Name' class='input input-bordered input-primary w-full' />
+        <input type='email' placeholder='Email Address' class='input input-bordered input-secondary w-full' />
+        <textarea class='textarea textarea-accent' placeholder='Your Message'></textarea>
+        <button class='btn btn-outline btn-primary'>Send Message</button>
+    </div>
+{% endblock %}

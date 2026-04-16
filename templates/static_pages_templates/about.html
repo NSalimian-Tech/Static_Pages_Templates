@@ -1,0 +1,17 @@
+﻿{% extends 'static_pages_templates/base.html' %}
+{% block theme %}dark{% endblock %}
+{% block title %}About Us{% endblock %}
+{% block h1 %}Our Tech Stack{% endblock %}
+{% block h2 %}Exploring Mixed Data Types{% endblock %}
+{% block main %}
+    <div class='grid grid-cols-1 md:grid-cols-2 gap-4'>
+        <div class='alert alert-info shadow-lg'>
+            <span>Below is a list of 6 mixed elements rendered via Django Loop:</span>
+        </div>
+        <ul class='steps steps-vertical'>
+            {% for item in mixed_list %}
+                <li class='step step-primary'>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+{% endblock %}

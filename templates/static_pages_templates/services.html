@@ -1,0 +1,25 @@
+﻿{% extends 'static_pages_templates/base.html' %}
+{% block theme %}retro{% endblock %}
+{% block title %}Services{% endblock %}
+{% block h1 %}Professional Services{% endblock %}
+{% block h2 %}Detailed Pricing & Status{% endblock %}
+{% block main %}
+    <div class='overflow-x-auto'>
+        <table class='table w-full shadow-xl'>
+            <thead>
+                <tr class='bg-secondary text-secondary-content'>
+                    <th>Service Name</th>
+                    <th>Value / Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for key, value in services_dict.items %}
+                <tr>
+                    <td class='font-bold'>{{ key }}</td>
+                    <td><div class='badge badge-outline'>{{ value }}</div></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endblock %}

@@ -1,0 +1,12 @@
+﻿{% extends 'static_pages_templates/base.html' %}
+{% block theme %}cupcake{% endblock %}
+{% block title %}Home | Welcome{% endblock %}
+{% block h1 %}Najme's Dev Studio Django Home{% endblock %}
+{% block h2 %}Current Session Data{% endblock %}
+{% block main %}
+    <div class='bg-primary text-primary-content p-6 rounded-2xl shadow-lg'>
+        <p class='text-xl'>Hello, <strong>{{ site_title }}</strong>!</p>
+        <p>System Status: <span class='badge badge-secondary'>{{ is_active }}</span></p>
+        <p>Unique Page ID: <span class='badge badge-accent'>{{ page_id }}</span></p>
+    </div>
+{% endblock %}
